@@ -1,0 +1,172 @@
+{
+  "target_date": "2026-12-20",
+  "top_3": [
+    {
+      "rank": 1,
+      "city": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69,
+      "anomaly_score": 7.68,
+      "metrics": {
+        "temp_mean_24h": 1.99,
+        "temp_zscore": 2.23,
+        "temp_swing_24h": 4.3,
+        "precip_24h_mm": 25.2,
+        "max_wind_kmh": 8.0
+      },
+      "summary": "東京降雨量達25.2毫米，氣溫較基準偏低5.4度，伴隨顯著降雨與溫差。"
+    },
+    {
+      "rank": 2,
+      "city": "Taipei",
+      "lat": 25.03,
+      "lon": 121.56,
+      "anomaly_score": 6.36,
+      "metrics": {
+        "temp_mean_24h": 12.97,
+        "temp_zscore": 2.49,
+        "temp_swing_24h": 3.0,
+        "precip_24h_mm": 6.3,
+        "max_wind_kmh": 13.3
+      },
+      "summary": "台北氣溫顯著低於7日基準約7.28度，伴隨6.3毫米降雨與13.3公里/小時陣風，氣溫異常偏低。"
+    },
+    {
+      "rank": 3,
+      "city": "Reykjavik",
+      "lat": 64.15,
+      "lon": -21.94,
+      "anomaly_score": 4.07,
+      "metrics": {
+        "temp_mean_24h": -0.88,
+        "temp_zscore": 1.08,
+        "temp_swing_24h": 4.6,
+        "precip_24h_mm": 2.4,
+        "max_wind_kmh": 36.7
+      },
+      "summary": "雷克雅維克出現高達36.7公里/小時的強風，氣溫波動明顯，為北歐地區顯著的氣象異常。"
+    }
+  ],
+  "all_cities": [
+    {
+      "city": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69,
+      "anomaly_score": 7.68
+    },
+    {
+      "city": "Taipei",
+      "lat": 25.03,
+      "lon": 121.56,
+      "anomaly_score": 6.36
+    },
+    {
+      "city": "Reykjavik",
+      "lat": 64.15,
+      "lon": -21.94,
+      "anomaly_score": 4.07
+    },
+    {
+      "city": "Anchorage",
+      "lat": 61.22,
+      "lon": -149.9,
+      "anomaly_score": 3.95
+    },
+    {
+      "city": "Paris",
+      "lat": 48.86,
+      "lon": 2.35,
+      "anomaly_score": 3.68
+    },
+    {
+      "city": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98,
+      "anomaly_score": 3.65
+    },
+    {
+      "city": "New York",
+      "lat": 40.71,
+      "lon": -74.01,
+      "anomaly_score": 3.59
+    },
+    {
+      "city": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63,
+      "anomaly_score": 3.58
+    },
+    {
+      "city": "Moscow",
+      "lat": 55.76,
+      "lon": 37.62,
+      "anomaly_score": 3.12
+    },
+    {
+      "city": "London",
+      "lat": 51.51,
+      "lon": -0.13,
+      "anomaly_score": 3.1
+    },
+    {
+      "city": "Dubai",
+      "lat": 25.2,
+      "lon": 55.27,
+      "anomaly_score": 3.08
+    },
+    {
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "anomaly_score": 2.95
+    },
+    {
+      "city": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "anomaly_score": 2.48
+    },
+    {
+      "city": "Sao Paulo",
+      "lat": -23.55,
+      "lon": -46.63,
+      "anomaly_score": 2.44
+    },
+    {
+      "city": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42,
+      "anomaly_score": 2.26
+    },
+    {
+      "city": "Nairobi",
+      "lat": -1.29,
+      "lon": 36.82,
+      "anomaly_score": 2.2
+    },
+    {
+      "city": "Cairo",
+      "lat": 30.04,
+      "lon": 31.24,
+      "anomaly_score": 2.14
+    },
+    {
+      "city": "Ushuaia",
+      "lat": -54.8,
+      "lon": -68.3,
+      "anomaly_score": 2.03
+    },
+    {
+      "city": "Mexico City",
+      "lat": 19.43,
+      "lon": -99.13,
+      "anomaly_score": 1.89
+    },
+    {
+      "city": "New Delhi",
+      "lat": 28.61,
+      "lon": 77.21,
+      "anomaly_score": 1.6
+    }
+  ]
+}

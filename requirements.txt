@@ -1,0 +1,5 @@
+google-genai
+google-adk
+mcp<2
+httpx
+pytest
