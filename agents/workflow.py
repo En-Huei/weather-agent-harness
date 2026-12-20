@@ -28,11 +28,13 @@ from harness.sandbox_tools import (
 )
 from harness.skill_loader import list_available_skills, load_skill
 
+DEFAULT_MODEL_CANDIDATES = ("gemini-3.5-flash", "gemini-3.5-flash-lite")
+
 MODEL_CANDIDATES = [
     m.strip()
     for m in os.getenv(
         "GEMINI_MODELS",
-        "gemini-3.5-flash,gemini-3.5-flash-lite,gemini-2.5-flash,gemini-2.5-flash-lite",
+        ",".join(DEFAULT_MODEL_CANDIDATES),
     ).split(",")
     if m.strip()
 ]
