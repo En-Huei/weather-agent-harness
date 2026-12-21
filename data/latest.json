@@ -1,172 +1,172 @@
 {
-  "target_date": "2026-12-20",
+  "target_date": "2026-12-21",
   "top_3": [
     {
+      "rank": 1,
+      "city": "Anchorage",
+      "lat": 61.22,
+      "lon": -149.9,
+      "anomaly_score": 6.12,
+      "metrics": {
+        "temp_mean_24h": -19.07,
+        "temp_zscore": 2.69,
+        "temp_swing_24h": 2.8,
+        "precip_24h_mm": 0.0,
+        "max_wind_kmh": 13.4
+      },
+      "summary": "安克拉治遭遇極端嚴寒，平均溫度跌至 -19.07°C，顯著低於 7 日基準線，溫差與風速亦相當顯著。"
+    },
+    {
+      "rank": 2,
       "city": "Tokyo",
       "lat": 35.68,
       "lon": 139.69,
-      "anomaly_score": 7.68,
+      "anomaly_score": 4.43,
       "metrics": {
-        "temp_mean_24h": 1.99,
-        "temp_zscore": 2.23,
+        "temp_mean_24h": 1.17,
+        "temp_zscore": 1.76,
         "temp_swing_24h": 4.3,
-        "precip_24h_mm": 25.2,
-        "max_wind_kmh": 8.0
+        "precip_24h_mm": 3.0,
+        "max_wind_kmh": 5.4
       },
-      "summary": "Tokyo的天氣出現異常。 氣溫偏差顯著（Z-score: 2.23）。降雨量偏高（25.2mm）。",
-      "rank": 1
+      "summary": "東京氣溫明顯低於往常，平均溫度降至 1.17°C，伴隨降雨與溫差波動，呈現顯著的寒冷異常。"
     },
     {
-      "city": "Taipei",
-      "lat": 25.03,
-      "lon": 121.56,
-      "anomaly_score": 6.38,
+      "rank": 3,
+      "city": "Paris",
+      "lat": 48.86,
+      "lon": 2.35,
+      "anomaly_score": 3.55,
       "metrics": {
-        "temp_mean_24h": 13.01,
-        "temp_zscore": 2.48,
-        "temp_swing_24h": 3.1,
-        "precip_24h_mm": 6.7,
-        "max_wind_kmh": 13.3
-      },
-      "summary": "Taipei的天氣出現異常。 氣溫偏差顯著（Z-score: 2.48）。",
-      "rank": 2
-    },
-    {
-      "city": "Reykjavik",
-      "lat": 64.15,
-      "lon": -21.94,
-      "anomaly_score": 4.26,
-      "metrics": {
-        "temp_mean_24h": -1.01,
+        "temp_mean_24h": 8.47,
         "temp_zscore": 1.13,
-        "temp_swing_24h": 4.5,
-        "precip_24h_mm": 3.5,
-        "max_wind_kmh": 36.0
+        "temp_swing_24h": 2.4,
+        "precip_24h_mm": 4.5,
+        "max_wind_kmh": 17.8
       },
-      "summary": "Reykjavik的天氣出現異常。 出現強風（36.0km/h）。",
-      "rank": 3
+      "summary": "巴黎出現降雨與較強風速（最高達每小時 17.8 公里），氣溫微幅低於基準線，天候狀況不穩定。"
     }
   ],
   "all_cities": [
     {
+      "city": "Anchorage",
+      "lat": 61.22,
+      "lon": -149.9,
+      "anomaly_score": 6.12
+    },
+    {
       "city": "Tokyo",
       "lat": 35.68,
       "lon": 139.69,
-      "anomaly_score": 7.68
-    },
-    {
-      "city": "Taipei",
-      "lat": 25.03,
-      "lon": 121.56,
-      "anomaly_score": 6.38
-    },
-    {
-      "city": "Reykjavik",
-      "lat": 64.15,
-      "lon": -21.94,
-      "anomaly_score": 4.26
+      "anomaly_score": 4.43
     },
     {
       "city": "Paris",
       "lat": 48.86,
       "lon": 2.35,
-      "anomaly_score": 4.12
-    },
-    {
-      "city": "Chicago",
-      "lat": 41.88,
-      "lon": -87.63,
-      "anomaly_score": 3.99
-    },
-    {
-      "city": "Seoul",
-      "lat": 37.57,
-      "lon": 126.98,
-      "anomaly_score": 3.65
-    },
-    {
-      "city": "New York",
-      "lat": 40.71,
-      "lon": -74.01,
-      "anomaly_score": 3.59
-    },
-    {
-      "city": "Anchorage",
-      "lat": 61.22,
-      "lon": -149.9,
-      "anomaly_score": 3.34
-    },
-    {
-      "city": "Dubai",
-      "lat": 25.2,
-      "lon": 55.27,
-      "anomaly_score": 3.16
-    },
-    {
-      "city": "Moscow",
-      "lat": 55.76,
-      "lon": 37.62,
-      "anomaly_score": 3.11
-    },
-    {
-      "city": "Cape Town",
-      "lat": -33.92,
-      "lon": 18.42,
-      "anomaly_score": 3.09
-    },
-    {
-      "city": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
-      "anomaly_score": 3.03
+      "anomaly_score": 3.55
     },
     {
       "city": "London",
       "lat": 51.51,
       "lon": -0.13,
-      "anomaly_score": 2.96
+      "anomaly_score": 3.5
     },
     {
-      "city": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
-      "anomaly_score": 2.88
+      "city": "Dubai",
+      "lat": 25.2,
+      "lon": 55.27,
+      "anomaly_score": 3.34
     },
     {
-      "city": "Sao Paulo",
-      "lat": -23.55,
-      "lon": -46.63,
-      "anomaly_score": 2.44
+      "city": "Taipei",
+      "lat": 25.03,
+      "lon": 121.56,
+      "anomaly_score": 3.31
+    },
+    {
+      "city": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63,
+      "anomaly_score": 3.27
     },
     {
       "city": "Ushuaia",
       "lat": -54.8,
       "lon": -68.3,
-      "anomaly_score": 2.13
+      "anomaly_score": 2.74
     },
     {
-      "city": "Cairo",
-      "lat": 30.04,
-      "lon": 31.24,
-      "anomaly_score": 2.05
-    },
-    {
-      "city": "Nairobi",
-      "lat": -1.29,
-      "lon": 36.82,
-      "anomaly_score": 1.9
-    },
-    {
-      "city": "Mexico City",
-      "lat": 19.43,
-      "lon": -99.13,
-      "anomaly_score": 1.84
+      "city": "Sao Paulo",
+      "lat": -23.55,
+      "lon": -46.63,
+      "anomaly_score": 2.73
     },
     {
       "city": "New Delhi",
       "lat": 28.61,
       "lon": 77.21,
+      "anomaly_score": 2.66
+    },
+    {
+      "city": "Moscow",
+      "lat": 55.76,
+      "lon": 37.62,
+      "anomaly_score": 2.62
+    },
+    {
+      "city": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "anomaly_score": 2.49
+    },
+    {
+      "city": "Reykjavik",
+      "lat": 64.15,
+      "lon": -21.94,
+      "anomaly_score": 2.32
+    },
+    {
+      "city": "Cairo",
+      "lat": 30.04,
+      "lon": 31.24,
+      "anomaly_score": 1.93
+    },
+    {
+      "city": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42,
+      "anomaly_score": 1.9
+    },
+    {
+      "city": "Nairobi",
+      "lat": -1.29,
+      "lon": 36.82,
       "anomaly_score": 1.83
+    },
+    {
+      "city": "New York",
+      "lat": 40.71,
+      "lon": -74.01,
+      "anomaly_score": 1.74
+    },
+    {
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "anomaly_score": 1.67
+    },
+    {
+      "city": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98,
+      "anomaly_score": 1.6
+    },
+    {
+      "city": "Mexico City",
+      "lat": 19.43,
+      "lon": -99.13,
+      "anomaly_score": 1.46
     }
   ]
 }
