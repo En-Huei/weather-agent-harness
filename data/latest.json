@@ -1,50 +1,50 @@
 {
-  "target_date": "2026-12-22",
+  "target_date": "2026-12-23",
   "top_3": [
     {
       "rank": 1,
       "city": "Chicago",
       "lat": 41.88,
       "lon": -87.63,
-      "anomaly_score": 7.34,
+      "anomaly_score": 5.97,
       "metrics": {
-        "temp_mean_24h": 8.01,
-        "temp_zscore": 2.83,
-        "temp_swing_24h": 8.1,
+        "temp_mean_24h": 10.89,
+        "temp_zscore": 2.26,
+        "temp_swing_24h": 5.4,
         "precip_24h_mm": 1.1,
-        "max_wind_kmh": 22.4
+        "max_wind_kmh": 23.7
       },
-      "summary": "芝加哥氣溫較7日基準顯著偏暖，日夜溫差明顯且伴隨降雨與強風，天氣異常顯著。"
+      "summary": "芝加哥氣溫顯著高於7天基準均值，且伴隨強風與降水，形成顯著的氣象異常。"
     },
     {
       "rank": 2,
-      "city": "Paris",
-      "lat": 48.86,
-      "lon": 2.35,
-      "anomaly_score": 4.99,
-      "metrics": {
-        "temp_mean_24h": 7.7,
-        "temp_zscore": 1.58,
-        "temp_swing_24h": 3.3,
-        "precip_24h_mm": 8.8,
-        "max_wind_kmh": 18.7
-      },
-      "summary": "巴黎氣溫低於7日基準，伴隨顯著降雨（8.8毫米）與較大風速，氣象狀況不穩定。"
-    },
-    {
-      "rank": 3,
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21,
-      "anomaly_score": 3.78,
+      "anomaly_score": 5.14,
       "metrics": {
-        "temp_mean_24h": 24.42,
-        "temp_zscore": 1.02,
-        "temp_swing_24h": 9.6,
-        "precip_24h_mm": 0.0,
-        "max_wind_kmh": 23.4
+        "temp_mean_24h": 23.08,
+        "temp_zscore": 0.48,
+        "temp_swing_24h": 17.4,
+        "precip_24h_mm": 17.2,
+        "max_wind_kmh": 21.8
       },
-      "summary": "雪梨氣溫偏高且日夜溫差大，伴隨每小時超過23公里的強風，呈現明顯的季節過渡期氣候異常。"
+      "summary": "悉尼最高氣溫飆升並出現巨大溫差與顯著降水及強風，天氣極度不穩定。"
+    },
+    {
+      "rank": 3,
+      "city": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "anomaly_score": 4.95,
+      "metrics": {
+        "temp_mean_24h": 25.62,
+        "temp_zscore": 0.35,
+        "temp_swing_24h": 7.3,
+        "precip_24h_mm": 31.9,
+        "max_wind_kmh": 10.1
+      },
+      "summary": "新加坡出現顯著降雨累積，氣溫與降水組合表現出強烈的熱帶雨區異常。"
     }
   ],
   "all_cities": [
@@ -52,121 +52,121 @@
       "city": "Chicago",
       "lat": 41.88,
       "lon": -87.63,
-      "anomaly_score": 7.34
-    },
-    {
-      "city": "Paris",
-      "lat": 48.86,
-      "lon": 2.35,
-      "anomaly_score": 4.99
+      "anomaly_score": 5.97
     },
     {
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21,
-      "anomaly_score": 3.78
-    },
-    {
-      "city": "Sao Paulo",
-      "lat": -23.55,
-      "lon": -46.63,
-      "anomaly_score": 3.74
-    },
-    {
-      "city": "London",
-      "lat": 51.51,
-      "lon": -0.13,
-      "anomaly_score": 3.55
-    },
-    {
-      "city": "Cape Town",
-      "lat": -33.92,
-      "lon": 18.42,
-      "anomaly_score": 3.46
-    },
-    {
-      "city": "Dubai",
-      "lat": 25.2,
-      "lon": 55.27,
-      "anomaly_score": 3.37
-    },
-    {
-      "city": "Moscow",
-      "lat": 55.76,
-      "lon": 37.62,
-      "anomaly_score": 3.01
-    },
-    {
-      "city": "New Delhi",
-      "lat": 28.61,
-      "lon": 77.21,
-      "anomaly_score": 2.92
+      "anomaly_score": 5.14
     },
     {
       "city": "Singapore",
       "lat": 1.35,
       "lon": 103.82,
-      "anomaly_score": 2.88
-    },
-    {
-      "city": "Ushuaia",
-      "lat": -54.8,
-      "lon": -68.3,
-      "anomaly_score": 2.66
-    },
-    {
-      "city": "Anchorage",
-      "lat": 61.22,
-      "lon": -149.9,
-      "anomaly_score": 2.55
-    },
-    {
-      "city": "Cairo",
-      "lat": 30.04,
-      "lon": 31.24,
-      "anomaly_score": 2.32
-    },
-    {
-      "city": "New York",
-      "lat": 40.71,
-      "lon": -74.01,
-      "anomaly_score": 2.29
-    },
-    {
-      "city": "Mexico City",
-      "lat": 19.43,
-      "lon": -99.13,
-      "anomaly_score": 2.14
-    },
-    {
-      "city": "Seoul",
-      "lat": 37.57,
-      "lon": 126.98,
-      "anomaly_score": 1.97
-    },
-    {
-      "city": "Nairobi",
-      "lat": -1.29,
-      "lon": 36.82,
-      "anomaly_score": 1.84
-    },
-    {
-      "city": "Taipei",
-      "lat": 25.03,
-      "lon": 121.56,
-      "anomaly_score": 1.75
+      "anomaly_score": 4.95
     },
     {
       "city": "Reykjavik",
       "lat": 64.15,
       "lon": -21.94,
-      "anomaly_score": 1.67
+      "anomaly_score": 4.62
+    },
+    {
+      "city": "Anchorage",
+      "lat": 61.22,
+      "lon": -149.9,
+      "anomaly_score": 4.14
+    },
+    {
+      "city": "New York",
+      "lat": 40.71,
+      "lon": -74.01,
+      "anomaly_score": 3.89
     },
     {
       "city": "Tokyo",
       "lat": 35.68,
       "lon": 139.69,
-      "anomaly_score": 1.12
+      "anomaly_score": 3.85
+    },
+    {
+      "city": "Sao Paulo",
+      "lat": -23.55,
+      "lon": -46.63,
+      "anomaly_score": 3.71
+    },
+    {
+      "city": "Ushuaia",
+      "lat": -54.8,
+      "lon": -68.3,
+      "anomaly_score": 3.56
+    },
+    {
+      "city": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42,
+      "anomaly_score": 3.49
+    },
+    {
+      "city": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98,
+      "anomaly_score": 3.35
+    },
+    {
+      "city": "Paris",
+      "lat": 48.86,
+      "lon": 2.35,
+      "anomaly_score": 2.94
+    },
+    {
+      "city": "Dubai",
+      "lat": 25.2,
+      "lon": 55.27,
+      "anomaly_score": 2.86
+    },
+    {
+      "city": "London",
+      "lat": 51.51,
+      "lon": -0.13,
+      "anomaly_score": 2.4
+    },
+    {
+      "city": "Cairo",
+      "lat": 30.04,
+      "lon": 31.24,
+      "anomaly_score": 2.35
+    },
+    {
+      "city": "Moscow",
+      "lat": 55.76,
+      "lon": 37.62,
+      "anomaly_score": 2.17
+    },
+    {
+      "city": "Taipei",
+      "lat": 25.03,
+      "lon": 121.56,
+      "anomaly_score": 2.06
+    },
+    {
+      "city": "Mexico City",
+      "lat": 19.43,
+      "lon": -99.13,
+      "anomaly_score": 2.04
+    },
+    {
+      "city": "New Delhi",
+      "lat": 28.61,
+      "lon": 77.21,
+      "anomaly_score": 2.0
+    },
+    {
+      "city": "Nairobi",
+      "lat": -1.29,
+      "lon": 36.82,
+      "anomaly_score": 2.0
     }
   ]
 }
