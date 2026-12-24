@@ -1,172 +1,172 @@
 {
-  "target_date": "2026-12-23",
+  "target_date": "2026-12-24",
   "top_3": [
     {
       "rank": 1,
-      "city": "Chicago",
-      "lat": 41.88,
-      "lon": -87.63,
-      "anomaly_score": 5.97,
+      "city": "New York",
+      "lat": 40.71,
+      "lon": -74.01,
+      "anomaly_score": 11.86,
       "metrics": {
-        "temp_mean_24h": 10.89,
-        "temp_zscore": 2.26,
-        "temp_swing_24h": 5.4,
-        "precip_24h_mm": 1.1,
-        "max_wind_kmh": 23.7
+        "temp_mean_24h": 15.63,
+        "temp_zscore": 2.87,
+        "temp_swing_24h": 3.4,
+        "precip_24h_mm": 42.7,
+        "max_wind_kmh": 45.3
       },
-      "summary": "芝加哥氣溫顯著高於7天基準均值，且伴隨強風與降水，形成顯著的氣象異常。"
+      "summary": "紐約市出現顯著的氣象異常（綜合評分 11.86），氣溫顯著高於7日基準（Z-score 2.87），並伴隨高達 42.7 mm 的強降雨與 45.3 km/h 的強陣風。"
     },
     {
       "rank": 2,
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21,
-      "anomaly_score": 5.14,
+      "anomaly_score": 8.64,
       "metrics": {
-        "temp_mean_24h": 23.08,
-        "temp_zscore": 0.48,
-        "temp_swing_24h": 17.4,
-        "precip_24h_mm": 17.2,
-        "max_wind_kmh": 21.8
+        "temp_mean_24h": 17.2,
+        "temp_zscore": 1.33,
+        "temp_swing_24h": 7.5,
+        "precip_24h_mm": 37.7,
+        "max_wind_kmh": 43.7
       },
-      "summary": "悉尼最高氣溫飆升並出現巨大溫差與顯著降水及強風，天氣極度不穩定。"
+      "summary": "雪梨觀測到顯著降水（37.7 mm）與強烈陣風（43.7 km/h），氣溫相較於基準值偏低，綜合評分達 8.64。"
     },
     {
       "rank": 3,
-      "city": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
-      "anomaly_score": 4.95,
+      "city": "Reykjavik",
+      "lat": 64.15,
+      "lon": -21.94,
+      "anomaly_score": 6.77,
       "metrics": {
-        "temp_mean_24h": 25.62,
-        "temp_zscore": 0.35,
-        "temp_swing_24h": 7.3,
-        "precip_24h_mm": 31.9,
-        "max_wind_kmh": 10.1
+        "temp_mean_24h": 3.09,
+        "temp_zscore": 1.9,
+        "temp_swing_24h": 3.0,
+        "precip_24h_mm": 11.0,
+        "max_wind_kmh": 47.2
       },
-      "summary": "新加坡出現顯著降雨累積，氣溫與降水組合表現出強烈的熱帶雨區異常。"
+      "summary": "雷克雅維克出現極端強風（最高風速 47.2 km/h）以及顯著高於基準的氣溫（均溫 3.09°C），綜合評分 6.77。"
     }
   ],
   "all_cities": [
     {
-      "city": "Chicago",
-      "lat": 41.88,
-      "lon": -87.63,
-      "anomaly_score": 5.97
+      "city": "New York",
+      "lat": 40.71,
+      "lon": -74.01,
+      "anomaly_score": 11.86
     },
     {
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21,
-      "anomaly_score": 5.14
-    },
-    {
-      "city": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
-      "anomaly_score": 4.95
+      "anomaly_score": 8.64
     },
     {
       "city": "Reykjavik",
       "lat": 64.15,
       "lon": -21.94,
-      "anomaly_score": 4.62
+      "anomaly_score": 6.77
     },
     {
-      "city": "Anchorage",
-      "lat": 61.22,
-      "lon": -149.9,
-      "anomaly_score": 4.14
-    },
-    {
-      "city": "New York",
-      "lat": 40.71,
-      "lon": -74.01,
-      "anomaly_score": 3.89
-    },
-    {
-      "city": "Tokyo",
-      "lat": 35.68,
-      "lon": 139.69,
-      "anomaly_score": 3.85
-    },
-    {
-      "city": "Sao Paulo",
-      "lat": -23.55,
-      "lon": -46.63,
-      "anomaly_score": 3.71
-    },
-    {
-      "city": "Ushuaia",
-      "lat": -54.8,
-      "lon": -68.3,
-      "anomaly_score": 3.56
-    },
-    {
-      "city": "Cape Town",
-      "lat": -33.92,
-      "lon": 18.42,
-      "anomaly_score": 3.49
-    },
-    {
-      "city": "Seoul",
-      "lat": 37.57,
-      "lon": 126.98,
-      "anomaly_score": 3.35
-    },
-    {
-      "city": "Paris",
-      "lat": 48.86,
-      "lon": 2.35,
-      "anomaly_score": 2.94
-    },
-    {
-      "city": "Dubai",
-      "lat": 25.2,
-      "lon": 55.27,
-      "anomaly_score": 2.86
+      "city": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63,
+      "anomaly_score": 5.32
     },
     {
       "city": "London",
       "lat": 51.51,
       "lon": -0.13,
-      "anomaly_score": 2.4
+      "anomaly_score": 5.06
+    },
+    {
+      "city": "Anchorage",
+      "lat": 61.22,
+      "lon": -149.9,
+      "anomaly_score": 4.19
+    },
+    {
+      "city": "Sao Paulo",
+      "lat": -23.55,
+      "lon": -46.63,
+      "anomaly_score": 4.17
+    },
+    {
+      "city": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69,
+      "anomaly_score": 3.94
     },
     {
       "city": "Cairo",
       "lat": 30.04,
       "lon": 31.24,
-      "anomaly_score": 2.35
+      "anomaly_score": 3.5
     },
     {
-      "city": "Moscow",
-      "lat": 55.76,
-      "lon": 37.62,
-      "anomaly_score": 2.17
+      "city": "Dubai",
+      "lat": 25.2,
+      "lon": 55.27,
+      "anomaly_score": 3.36
     },
     {
       "city": "Taipei",
       "lat": 25.03,
       "lon": 121.56,
-      "anomaly_score": 2.06
+      "anomaly_score": 3.15
     },
     {
-      "city": "Mexico City",
-      "lat": 19.43,
-      "lon": -99.13,
-      "anomaly_score": 2.04
+      "city": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42,
+      "anomaly_score": 3.09
+    },
+    {
+      "city": "Ushuaia",
+      "lat": -54.8,
+      "lon": -68.3,
+      "anomaly_score": 2.93
     },
     {
       "city": "New Delhi",
       "lat": 28.61,
       "lon": 77.21,
-      "anomaly_score": 2.0
+      "anomaly_score": 2.88
     },
     {
       "city": "Nairobi",
       "lat": -1.29,
       "lon": 36.82,
-      "anomaly_score": 2.0
+      "anomaly_score": 2.2
+    },
+    {
+      "city": "Mexico City",
+      "lat": 19.43,
+      "lon": -99.13,
+      "anomaly_score": 1.88
+    },
+    {
+      "city": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "anomaly_score": 1.83
+    },
+    {
+      "city": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98,
+      "anomaly_score": 1.33
+    },
+    {
+      "city": "Paris",
+      "lat": 48.86,
+      "lon": 2.35,
+      "anomaly_score": 1.06
+    },
+    {
+      "city": "Moscow",
+      "lat": 55.76,
+      "lon": 37.62,
+      "anomaly_score": 1.01
     }
   ]
 }
