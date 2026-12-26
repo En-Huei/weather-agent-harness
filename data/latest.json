@@ -1,172 +1,172 @@
 {
-  "target_date": "2026-12-25",
+  "target_date": "2026-12-26",
   "top_3": [
     {
       "rank": 1,
-      "city": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
-      "anomaly_score": 7.98,
-      "metrics": {
-        "temp_mean_24h": 17.08,
-        "temp_zscore": 1.01,
-        "temp_swing_24h": 6.7,
-        "precip_24h_mm": 40.5,
-        "max_wind_kmh": 37.1
-      },
-      "summary": "雪梨降雨量異常豐沛（達40.5毫米），且伴隨每小時37.1公里的強風。"
-    },
-    {
-      "rank": 2,
-      "city": "Moscow",
-      "lat": 55.76,
-      "lon": 37.62,
-      "anomaly_score": 6.49,
-      "metrics": {
-        "temp_mean_24h": -2.36,
-        "temp_zscore": 3.0,
-        "temp_swing_24h": 2.2,
-        "precip_24h_mm": 0.2,
-        "max_wind_kmh": 7.5
-      },
-      "summary": "莫斯科氣溫顯著低於7日基準，Z-score達3.0，呈現顯著低溫異常。"
-    },
-    {
-      "rank": 3,
       "city": "Seoul",
       "lat": 37.57,
       "lon": 126.98,
-      "anomaly_score": 6.41,
+      "anomaly_score": 5.09,
       "metrics": {
-        "temp_mean_24h": -7.26,
-        "temp_zscore": 2.19,
-        "temp_swing_24h": 15.2,
+        "temp_mean_24h": -10.1,
+        "temp_zscore": 2.05,
+        "temp_swing_24h": 6.1,
         "precip_24h_mm": 0.0,
-        "max_wind_kmh": 15.1
+        "max_wind_kmh": 11.0
       },
-      "summary": "首爾氣溫波動劇烈，24小時內溫差高達15.2度，並伴隨嚴寒低溫。"
+      "summary": "首爾氣溫大幅低於 7 日基準值（平均溫度 -10.1°C），z 分數顯著偏高，呈現極端寒冷天氣。"
+    },
+    {
+      "rank": 2,
+      "city": "Taipei",
+      "lat": 25.03,
+      "lon": 121.56,
+      "anomaly_score": 4.72,
+      "metrics": {
+        "temp_mean_24h": 10.38,
+        "temp_zscore": 1.95,
+        "temp_swing_24h": 1.8,
+        "precip_24h_mm": 2.0,
+        "max_wind_kmh": 13.0
+      },
+      "summary": "台北氣溫顯著低於 7 日基準值（平均溫度 10.38°C，z 分數偏高），出現明顯降溫異常。"
+    },
+    {
+      "rank": 3,
+      "city": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "anomaly_score": 4.47,
+      "metrics": {
+        "temp_mean_24h": 25.74,
+        "temp_zscore": 0.32,
+        "temp_swing_24h": 6.9,
+        "precip_24h_mm": 28.1,
+        "max_wind_kmh": 9.9
+      },
+      "summary": "新加坡出現顯著降雨（累積雨量達 28.1 毫米），且氣溫日夜溫差與相對基準值有顯著波動。"
     }
   ],
   "all_cities": [
     {
-      "city": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
-      "anomaly_score": 7.98
-    },
-    {
-      "city": "Moscow",
-      "lat": 55.76,
-      "lon": 37.62,
-      "anomaly_score": 6.49
-    },
-    {
       "city": "Seoul",
       "lat": 37.57,
       "lon": 126.98,
-      "anomaly_score": 6.41
-    },
-    {
-      "city": "Paris",
-      "lat": 48.86,
-      "lon": 2.35,
-      "anomaly_score": 5.38
-    },
-    {
-      "city": "Cape Town",
-      "lat": -33.92,
-      "lon": 18.42,
-      "anomaly_score": 5.27
-    },
-    {
-      "city": "London",
-      "lat": 51.51,
-      "lon": -0.13,
-      "anomaly_score": 4.75
-    },
-    {
-      "city": "Chicago",
-      "lat": 41.88,
-      "lon": -87.63,
-      "anomaly_score": 4.57
-    },
-    {
-      "city": "New York",
-      "lat": 40.71,
-      "lon": -74.01,
-      "anomaly_score": 4.53
+      "anomaly_score": 5.09
     },
     {
       "city": "Taipei",
       "lat": 25.03,
       "lon": 121.56,
-      "anomaly_score": 4.2
-    },
-    {
-      "city": "Reykjavik",
-      "lat": 64.15,
-      "lon": -21.94,
-      "anomaly_score": 4.15
+      "anomaly_score": 4.72
     },
     {
       "city": "Singapore",
       "lat": 1.35,
       "lon": 103.82,
-      "anomaly_score": 4.13
+      "anomaly_score": 4.47
     },
     {
-      "city": "Mexico City",
-      "lat": 19.43,
-      "lon": -99.13,
-      "anomaly_score": 3.45
+      "city": "Moscow",
+      "lat": 55.76,
+      "lon": 37.62,
+      "anomaly_score": 4.26
     },
     {
       "city": "Sao Paulo",
       "lat": -23.55,
       "lon": -46.63,
-      "anomaly_score": 3.44
+      "anomaly_score": 3.14
     },
     {
-      "city": "Dubai",
-      "lat": 25.2,
-      "lon": 55.27,
+      "city": "New York",
+      "lat": 40.71,
+      "lon": -74.01,
+      "anomaly_score": 3.09
+    },
+    {
+      "city": "London",
+      "lat": 51.51,
+      "lon": -0.13,
       "anomaly_score": 3.02
     },
     {
       "city": "New Delhi",
       "lat": 28.61,
       "lon": 77.21,
-      "anomaly_score": 2.92
-    },
-    {
-      "city": "Tokyo",
-      "lat": 35.68,
-      "lon": 139.69,
-      "anomaly_score": 2.45
-    },
-    {
-      "city": "Cairo",
-      "lat": 30.04,
-      "lon": 31.24,
-      "anomaly_score": 2.43
-    },
-    {
-      "city": "Ushuaia",
-      "lat": -54.8,
-      "lon": -68.3,
-      "anomaly_score": 2.32
+      "anomaly_score": 2.88
     },
     {
       "city": "Nairobi",
       "lat": -1.29,
       "lon": 36.82,
-      "anomaly_score": 2.26
+      "anomaly_score": 2.45
+    },
+    {
+      "city": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69,
+      "anomaly_score": 2.38
+    },
+    {
+      "city": "Paris",
+      "lat": 48.86,
+      "lon": 2.35,
+      "anomaly_score": 2.38
+    },
+    {
+      "city": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42,
+      "anomaly_score": 2.15
+    },
+    {
+      "city": "Mexico City",
+      "lat": 19.43,
+      "lon": -99.13,
+      "anomaly_score": 1.99
+    },
+    {
+      "city": "Dubai",
+      "lat": 25.2,
+      "lon": 55.27,
+      "anomaly_score": 1.94
+    },
+    {
+      "city": "Reykjavik",
+      "lat": 64.15,
+      "lon": -21.94,
+      "anomaly_score": 1.86
+    },
+    {
+      "city": "Ushuaia",
+      "lat": -54.8,
+      "lon": -68.3,
+      "anomaly_score": 1.58
+    },
+    {
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "anomaly_score": 1.49
+    },
+    {
+      "city": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63,
+      "anomaly_score": 1.49
     },
     {
       "city": "Anchorage",
       "lat": 61.22,
       "lon": -149.9,
-      "anomaly_score": 0.88
+      "anomaly_score": 1.4
+    },
+    {
+      "city": "Cairo",
+      "lat": 30.04,
+      "lon": 31.24,
+      "anomaly_score": 1.37
     }
   ]
 }
