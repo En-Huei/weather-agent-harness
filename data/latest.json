@@ -1,172 +1,172 @@
 {
-  "target_date": "2026-12-27",
+  "target_date": "2026-12-28",
   "top_3": [
     {
       "rank": 1,
-      "city": "Mexico City",
-      "lat": 19.43,
-      "lon": -99.13,
-      "anomaly_score": 16.07,
+      "city": "New York",
+      "lat": 40.71,
+      "lon": -74.01,
+      "anomaly_score": 6.59,
       "metrics": {
-        "temp_mean_24h": -14.1,
-        "temp_zscore": 7.16,
-        "temp_swing_24h": 12.4,
-        "precip_24h_mm": 0.0,
-        "max_wind_kmh": 15.0
+        "temp_mean_24h": 6.79,
+        "temp_zscore": 0.09,
+        "temp_swing_24h": 3.0,
+        "precip_24h_mm": 47.0,
+        "max_wind_kmh": 42.3
       },
-      "summary": "墨西哥城氣溫數據出現異常波動（資料異常修正後溫差達 12.4°C），溫度偏離基準。"
+      "summary": "紐約市迎來極端降雨，24小時累積降雨量達 47.0 毫米，並伴隨高達 42.3 公里/小時的強風，氣象異常指數顯著。"
     },
     {
       "rank": 2,
-      "city": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
-      "anomaly_score": 4.64,
-      "metrics": {
-        "temp_mean_24h": 24.63,
-        "temp_zscore": 0.75,
-        "temp_swing_24h": 4.0,
-        "precip_24h_mm": 23.7,
-        "max_wind_kmh": 10.9
-      },
-      "summary": "新加坡降雨量顯著（23.7 mm），伴隨較大降水異常。"
-    },
-    {
-      "rank": 3,
       "city": "Reykjavik",
       "lat": 64.15,
       "lon": -21.94,
-      "anomaly_score": 4.47,
+      "anomaly_score": 4.59,
       "metrics": {
-        "temp_mean_24h": 2.62,
-        "temp_zscore": 0.92,
-        "temp_swing_24h": 6.0,
-        "precip_24h_mm": 8.0,
-        "max_wind_kmh": 37.1
+        "temp_mean_24h": 3.4,
+        "temp_zscore": 1.09,
+        "temp_swing_24h": 2.4,
+        "precip_24h_mm": 3.1,
+        "max_wind_kmh": 55.8
       },
-      "summary": "雷克雅維克出現極端強風（最高風速達 37.1 km/h）與顯著降水（8.0 mm），溫度較基準偏高。"
+      "summary": "雷克雅未克遭遇強烈烈風，最高陣風高達 55.8 公里/小時，氣溫與日夜溫差也出現明顯波動。"
+    },
+    {
+      "rank": 3,
+      "city": "Mexico City",
+      "lat": 19.43,
+      "lon": -99.13,
+      "anomaly_score": 3.66,
+      "metrics": {
+        "temp_mean_24h": 12.87,
+        "temp_zscore": 0.72,
+        "temp_swing_24h": 16.8,
+        "precip_24h_mm": 0.0,
+        "max_wind_kmh": 16.1
+      },
+      "summary": "墨西哥城出現劇烈的日夜溫差，達到 16.8°C，高低溫起伏極大。"
     }
   ],
   "all_cities": [
     {
-      "city": "Mexico City",
-      "lat": 19.43,
-      "lon": -99.13,
-      "anomaly_score": 16.07
-    },
-    {
-      "city": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
-      "anomaly_score": 4.64
+      "city": "New York",
+      "lat": 40.71,
+      "lon": -74.01,
+      "anomaly_score": 6.59
     },
     {
       "city": "Reykjavik",
       "lat": 64.15,
       "lon": -21.94,
-      "anomaly_score": 4.47
+      "anomaly_score": 4.59
     },
     {
-      "city": "Taipei",
-      "lat": 25.03,
-      "lon": 121.56,
-      "anomaly_score": 3.68
+      "city": "Mexico City",
+      "lat": 19.43,
+      "lon": -99.13,
+      "anomaly_score": 3.66
     },
     {
-      "city": "Cape Town",
-      "lat": -33.92,
-      "lon": 18.42,
-      "anomaly_score": 3.02
-    },
-    {
-      "city": "Ushuaia",
-      "lat": -54.8,
-      "lon": -68.3,
-      "anomaly_score": 2.86
-    },
-    {
-      "city": "New Delhi",
-      "lat": 28.61,
-      "lon": 77.21,
-      "anomaly_score": 2.84
-    },
-    {
-      "city": "Cairo",
-      "lat": 30.04,
-      "lon": 31.24,
-      "anomaly_score": 2.48
-    },
-    {
-      "city": "Sao Paulo",
-      "lat": -23.55,
-      "lon": -46.63,
-      "anomaly_score": 2.39
-    },
-    {
-      "city": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
-      "anomaly_score": 2.29
-    },
-    {
-      "city": "London",
-      "lat": 51.51,
-      "lon": -0.13,
-      "anomaly_score": 2.26
-    },
-    {
-      "city": "Nairobi",
-      "lat": -1.29,
-      "lon": 36.82,
-      "anomaly_score": 2.22
-    },
-    {
-      "city": "Moscow",
-      "lat": 55.76,
-      "lon": 37.62,
-      "anomaly_score": 2.15
-    },
-    {
-      "city": "Anchorage",
-      "lat": 61.22,
-      "lon": -149.9,
-      "anomaly_score": 2.15
-    },
-    {
-      "city": "Seoul",
-      "lat": 37.57,
-      "lon": 126.98,
-      "anomaly_score": 2.0
-    },
-    {
-      "city": "Tokyo",
-      "lat": 35.68,
-      "lon": 139.69,
-      "anomaly_score": 1.97
-    },
-    {
-      "city": "New York",
-      "lat": 40.71,
-      "lon": -74.01,
-      "anomaly_score": 1.96
-    },
-    {
-      "city": "Dubai",
-      "lat": 25.2,
-      "lon": 55.27,
-      "anomaly_score": 1.75
+      "city": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "anomaly_score": 3.39
     },
     {
       "city": "Paris",
       "lat": 48.86,
       "lon": 2.35,
-      "anomaly_score": 1.26
+      "anomaly_score": 3.39
+    },
+    {
+      "city": "Anchorage",
+      "lat": 61.22,
+      "lon": -149.9,
+      "anomaly_score": 3.18
+    },
+    {
+      "city": "Sao Paulo",
+      "lat": -23.55,
+      "lon": -46.63,
+      "anomaly_score": 3.06
+    },
+    {
+      "city": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42,
+      "anomaly_score": 2.92
+    },
+    {
+      "city": "Cairo",
+      "lat": 30.04,
+      "lon": 31.24,
+      "anomaly_score": 2.28
+    },
+    {
+      "city": "Moscow",
+      "lat": 55.76,
+      "lon": 37.62,
+      "anomaly_score": 2.27
+    },
+    {
+      "city": "Nairobi",
+      "lat": -1.29,
+      "lon": 36.82,
+      "anomaly_score": 2.23
+    },
+    {
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "anomaly_score": 2.1
+    },
+    {
+      "city": "New Delhi",
+      "lat": 28.61,
+      "lon": 77.21,
+      "anomaly_score": 2.06
+    },
+    {
+      "city": "Ushuaia",
+      "lat": -54.8,
+      "lon": -68.3,
+      "anomaly_score": 1.8
+    },
+    {
+      "city": "Taipei",
+      "lat": 25.03,
+      "lon": 121.56,
+      "anomaly_score": 1.52
+    },
+    {
+      "city": "London",
+      "lat": 51.51,
+      "lon": -0.13,
+      "anomaly_score": 1.43
+    },
+    {
+      "city": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98,
+      "anomaly_score": 1.42
     },
     {
       "city": "Chicago",
       "lat": 41.88,
       "lon": -87.63,
-      "anomaly_score": 1.1
+      "anomaly_score": 1.36
+    },
+    {
+      "city": "Dubai",
+      "lat": 25.2,
+      "lon": 55.27,
+      "anomaly_score": 1.34
+    },
+    {
+      "city": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69,
+      "anomaly_score": 1.19
     }
   ]
 }
